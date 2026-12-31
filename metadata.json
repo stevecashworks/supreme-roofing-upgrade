@@ -1,0 +1,6 @@
+{
+  "name": "Supreme Roofing",
+  "description": "Commercial roofing contractor serving aviation, industrial, cold storage, and institutional facilities nationwide since 1987. Roofing. Done. Right.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
